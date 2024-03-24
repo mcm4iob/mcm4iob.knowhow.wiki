@@ -6,3 +6,6 @@ In diesem Wiki möchte ich punktuelle Anleitungen, Erläuterungen und Hilfestell
 
 * [Merge eines fremden PRs in eigenen Branch mittels GitHub-Desktop](https://github.com/mcm4iob/mcm4iob.knowhow/wiki/%5BGitHub%5D-Merge-eines-fremden-PRs-in-eigenen-Branch-mittels-GitHub-Desktop)
 
+## important links
+
+* [jsonConfig Schema](https://github.com/ioBroker/ioBroker.admin/blob/master/packages/jsonConfig/SCHEMA.md)
