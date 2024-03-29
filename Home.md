@@ -8,4 +8,5 @@ In diesem Wiki möchte ich punktuelle Anleitungen, Erläuterungen und Hilfestell
 
 ## Nützliche Links
 
+* [io-package.json Schema](https://github.com/ioBroker/ioBroker.js-controller/blob/master/schemas/io-package.json)
 * [jsonConfig Schema](https://github.com/ioBroker/ioBroker.admin/blob/master/packages/jsonConfig/SCHEMA.md)
