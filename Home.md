@@ -12,3 +12,4 @@ In diesem Wiki möchte ich punktuelle Anleitungen, Erläuterungen und Hilfestell
 * [io-package.json Schema](https://github.com/ioBroker/ioBroker.js-controller/blob/master/schemas/io-package.json)
 * [jsonConfig Schema](https://github.com/ioBroker/ioBroker.admin/blob/master/packages/jsonConfig/SCHEMA.md)
 * [stable Repository News](https://github.com/ioBroker/ioBroker.docs/blob/master/docs/en/history/history.md)
+* [Weblate request repository](https://github.com/ioBrokerTranslator/requests)
