@@ -9,6 +9,7 @@ In diesem Wiki möchte ich punktuelle Anleitungen, Erläuterungen und Hilfestell
 ## Nützliche Links
 
 * [admin News](https://github.com/ioBroker/ioBroker.docs/tree/master/info)
+* [core Objects Schema](https://github.com/ioBroker/ioBroker.docs/blob/master/docs/en/dev/objectsschema.md)
 * [io-package.json Schema](https://github.com/ioBroker/ioBroker.js-controller/blob/master/schemas/io-package.json)
 * [js-controller README](https://github.com/ioBroker/ioBroker.js-controller/blob/master/README.md)
 * [jsonConfig Schema](https://github.com/ioBroker/ioBroker.admin/blob/master/packages/jsonConfig/SCHEMA.md)
