@@ -8,7 +8,7 @@ In diesem Wiki möchte ich punktuelle Anleitungen, Erläuterungen und Hilfestell
 
 ## Tipps und Tricks zu NPM
 
-* [NPM registry api]https://github.com/npm/registry/blob/master/docs/REGISTRY-API.md
+* [NPM registry api](https://github.com/npm/registry/blob/master/docs/REGISTRY-API.md)
 
 ## Nützliche Links
 
