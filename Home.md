@@ -6,6 +6,10 @@ In diesem Wiki möchte ich punktuelle Anleitungen, Erläuterungen und Hilfestell
 
 * [Merge eines fremden PRs in eigenen Branch mittels GitHub-Desktop](https://github.com/mcm4iob/mcm4iob.knowhow/wiki/%5BGitHub%5D-Merge-eines-fremden-PRs-in-eigenen-Branch-mittels-GitHub-Desktop)
 
+## Tipps und Tricks zu NPM
+
+* [NPM registry api]https://github.com/npm/registry/blob/master/docs/REGISTRY-API.md
+
 ## Nützliche Links
 
 * [admin News](https://github.com/ioBroker/ioBroker.docs/tree/master/info)
