@@ -12,6 +12,7 @@ In diesem Wiki möchte ich punktuelle Anleitungen, Erläuterungen und Hilfestell
 
 ## Nützliche Links
 
+* [adapter Api](https://github.com/ioBroker/ioBroker.js-controller/blob/master/packages/adapter/src/lib/adapter/adapter.ts)
 * [admin News](https://github.com/ioBroker/ioBroker.docs/tree/master/info)
 * [core Objects Schema](https://github.com/ioBroker/ioBroker.docs/blob/master/docs/en/dev/objectsschema.md)
 * [io-package.json Schema](https://github.com/ioBroker/ioBroker.js-controller/blob/master/schemas/io-package.json)
