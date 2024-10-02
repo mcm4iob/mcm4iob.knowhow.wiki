@@ -23,3 +23,4 @@ In diesem Wiki möchte ich punktuelle Anleitungen, Erläuterungen und Hilfestell
 
 ## Javascript
 * [jsdoc documentation](https://jsdoc.app/)
+* [ESM / CJS Einführung](https://blog.logrocket.com/commonjs-vs-es-modules-node-js/)
