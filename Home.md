@@ -18,7 +18,7 @@ In diesem Wiki möchte ich punktuelle Anleitungen, Erläuterungen und Hilfestell
 * [Das ACK Flag](https://forum.iobroker.net/topic/61876/best%C3%A4tigt-acknowledged-flag-bedeutung-ein-mysterium)
 * [io-package.json Schema](https://github.com/ioBroker/ioBroker.js-controller/blob/master/schemas/io-package.json)
 * [js-controller README](https://github.com/ioBroker/ioBroker.js-controller/blob/master/README.md)
-* [jsonConfig Schema](https://github.com/ioBroker/ioBroker.admin/blob/master/packages/jsonConfig/SCHEMA.md)
+* [jsonConfig Schema](https://github.com/ioBroker/ioBroker.admin/blob/master/packages/jsonConfig/README.md)
 * [stable Repository News](https://github.com/ioBroker/ioBroker.docs/blob/master/docs/en/history/history.md)
 * [Weblate request repository](https://github.com/ioBrokerTranslator/requests)
 
