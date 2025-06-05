@@ -21,6 +21,7 @@ In diesem Wiki möchte ich punktuelle Anleitungen, Erläuterungen und Hilfestell
 * [jsonConfig Schema](https://github.com/ioBroker/ioBroker.admin/blob/master/packages/jsonConfig/README.md)
 * [stable Repository News](https://github.com/ioBroker/ioBroker.docs/blob/master/docs/en/history/history.md)
 * [Weblate request repository](https://github.com/ioBrokerTranslator/requests)
+* [inofficial documentation](https://iobroker.readthedocs.io/de/latest/)
 
 ## Javascript
 * [jsdoc documentation](https://jsdoc.app/)
