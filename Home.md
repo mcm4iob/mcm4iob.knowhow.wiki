@@ -27,5 +27,7 @@ In diesem Wiki möchte ich punktuelle Anleitungen, Erläuterungen und Hilfestell
 * [jsdoc documentation](https://jsdoc.app/)
 * [ESM / CJS Einführung](https://blog.logrocket.com/commonjs-vs-es-modules-node-js/)
 
+## Youtube Videos
+* [Youtube Videos von Bluefox](https://www.youtube.com/@BluefoxFox)
 ## Copyright
 * [Disclaimer für README](https://github.com/Apollon77/ioBroker.daikin?tab=readme-ov-file#disclaimer)
