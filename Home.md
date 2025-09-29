@@ -23,7 +23,7 @@ In diesem Wiki möchte ich punktuelle Anleitungen, Erläuterungen und Hilfestell
 * [stable Repository News](https://github.com/ioBroker/ioBroker.docs/blob/master/docs/en/history/history.md)
 * [Weblate request repository](https://github.com/ioBrokerTranslator/requests)
 * [inofficial documentation](https://iobroker.readthedocs.io/de/latest/)
-* [File Storage]
+* [File Storage](https://github.com/mcm4iob/mcm4iob.knowhow/wiki/%5BioBroker%5D-File-Storage-in-ioBroker-Adapters)
 
 ## Javascript
 * [jsdoc documentation](https://jsdoc.app/)
