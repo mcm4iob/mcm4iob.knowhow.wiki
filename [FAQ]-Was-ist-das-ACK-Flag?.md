@@ -1,0 +1,1 @@
+https://forum.iobroker.net/topic/61876/best%C3%A4tigt-acknowledged-flag-bedeutung-ein-mysterium
