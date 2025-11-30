@@ -22,6 +22,7 @@ In diesem Wiki möchte ich punktuelle Anleitungen, Erläuterungen und Hilfestell
 * [js-controller README](https://github.com/ioBroker/ioBroker.js-controller/blob/master/README.md)
 * [jsonConfig Schema](https://github.com/ioBroker/ioBroker.admin/blob/master/packages/jsonConfig/README.md)
 * [stable Repository News](https://github.com/ioBroker/ioBroker.docs/blob/master/docs/en/history/history.md)
+* [state roles](https://github.com/ioBroker/ioBroker.docs/blob/master/docs/en/dev/stateroles.md)
 * [Weblate request repository](https://github.com/ioBrokerTranslator/requests)
 
 ## Javascript
